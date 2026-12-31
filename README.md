@@ -1,4 +1,4 @@
-# financial-sales-dashboard
+# financial-dashboard
 Power BI dashboard analysing sales and profit by country, product and segment
 # Financial Sales Dashboard (Power BI)
 
